@@ -1,0 +1,692 @@
+[
+  {
+    "id": "1",
+    "name": "Barbell Squats",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "2",
+    "name": "Romanian Deadlift",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "3",
+    "name": "Lunges",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "4",
+    "name": "Seated Dumbbell Calf Raise",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "30",
+    "rest": 90,
+    "tempo": "2-1-2-1",
+    "sessions": []
+  },
+  {
+    "id": "5",
+    "name": "Leg Press",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "6",
+    "name": "Seated Leg Extension",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "7",
+    "name": "Lying Leg Curl",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "8",
+    "name": "One Leg Dumbbell Calf Raise",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "30",
+    "rest": 90,
+    "tempo": "2-1-2-1",
+    "sessions": []
+  },
+  {
+    "id": "9",
+    "name": "Hack Squats",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "10",
+    "name": "Barbell Hip Thrust",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "11",
+    "name": "Nordic Hamstrings",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "12",
+    "name": "Seated Calf Raise - Leg Press Machine",
+    "target": "Legs",
+    "sets": 5,
+    "reps": "30",
+    "rest": 90,
+    "tempo": "2-1-2-1",
+    "sessions": []
+  },
+  {
+    "id": "13",
+    "name": "Barbell Bench Press",
+    "target": "Chest",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "14",
+    "name": "30 Degree Incline Bench Press",
+    "target": "Chest",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "15",
+    "name": "Decline Barbell Bench Press",
+    "target": "Chest",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "16",
+    "name": "Bicycle Crunches",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "50",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "17",
+    "name": "Barbell Floor Wiper",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "20",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "18",
+    "name": "Dumbbell Bench Press",
+    "target": "Chest",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "19",
+    "name": "30 Degree Incline Dumbbell Bench Press",
+    "target": "Chest",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "20",
+    "name": "Decline Barbell Bench Press",
+    "target": "Chest",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "21",
+    "name": "Dead Bug",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "50",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "22",
+    "name": "Hardstyle Plank",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "60 sec",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "23",
+    "name": "Heavy 1-Arm Crossovers",
+    "target": "Chest",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "24",
+    "name": "Low To High Cable Flyes",
+    "target": "Chest",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "25",
+    "name": "Weighted Chest Dip",
+    "target": "Chest",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "26",
+    "name": "Mountain Climbers",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "50",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "27",
+    "name": "Plank Hip Dips",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "60 sec",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "28",
+    "name": "Barbell Overhead Press",
+    "target": "Shoulders",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "29",
+    "name": "Leaning Cable Lateral Raise",
+    "target": "Shoulders",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "30",
+    "name": "Incline Y Raise",
+    "target": "Shoulders",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "31",
+    "name": "Battle Rope Slams",
+    "target": "Arms",
+    "sets": 3,
+    "reps": "60 sec",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "32",
+    "name": "Slow Hanging Leg Raises",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "20",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "33",
+    "name": "Arnold Press",
+    "target": "Shoulders",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "34",
+    "name": "Dumbbell Lateral Raise",
+    "target": "Shoulders",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "35",
+    "name": "Cable Face Pull",
+    "target": "Shoulders",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "36",
+    "name": "Swiss Ball 'Stir the Pot'",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "60 sec",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "37",
+    "name": "Russian Twists",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "50",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "38",
+    "name": "Seated Dumbbell Shoulder Press",
+    "target": "Shoulders",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "39",
+    "name": "Behind The Back Cable Lateral Raise",
+    "target": "Shoulders",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "40",
+    "name": "\"W\" Raises",
+    "target": "Shoulders",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "41",
+    "name": "Hollow Holds",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "60 sec",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "42",
+    "name": "Cable Crunch",
+    "target": "Abs",
+    "sets": 3,
+    "reps": "20",
+    "rest": 90,
+    "tempo": "-",
+    "sessions": []
+  },
+  {
+    "id": "43",
+    "name": "Close-Grip Bench Press",
+    "target": "Arms",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "44",
+    "name": "Dumbbell Overhead Triceps Extension",
+    "target": "Arms",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "45",
+    "name": "Barbell Biceps Curls",
+    "target": "Arms",
+    "sets": 4,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "46",
+    "name": "Close-Grip Concentration Barbell Curl",
+    "target": "Arms",
+    "sets": 4,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "47",
+    "name": "Cable Rope Hammer Curl",
+    "target": "Arms",
+    "sets": 3,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "48",
+    "name": "Triceps cable rope pushdown",
+    "target": "Arms",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "49",
+    "name": "Cable Overhead Extension With Rope",
+    "target": "Arms",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "50",
+    "name": "Cable Curl",
+    "target": "Arms",
+    "sets": 4,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "51",
+    "name": "Dumbbell Curl",
+    "target": "Arms",
+    "sets": 4,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "52",
+    "name": "Incline Dumbbell Hammer Curl",
+    "target": "Arms",
+    "sets": 3,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "53",
+    "name": "EZ-bar skullcrusher",
+    "target": "Arms",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "54",
+    "name": "Triceps Machine Dip",
+    "target": "Arms",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "55",
+    "name": "EZ-bar preacher curl",
+    "target": "Arms",
+    "sets": 4,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "56",
+    "name": "Barbell drag curl",
+    "target": "Arms",
+    "sets": 4,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "57",
+    "name": "Reverse-Grip Cable Biceps Curl",
+    "target": "Arms",
+    "sets": 3,
+    "reps": "8-12",
+    "rest": 90,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "58",
+    "name": "Bent-Over Barbell Row",
+    "target": "Back",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "59",
+    "name": "Lat Pulldown",
+    "target": "Back",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "60",
+    "name": "Seated Cable Row",
+    "target": "Back",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "61",
+    "name": "Barbell Shrug",
+    "target": "Back",
+    "sets": 5,
+    "reps": "12-16",
+    "rest": 90,
+    "tempo": "2-1-2-0",
+    "sessions": []
+  },
+  {
+    "id": "62",
+    "name": "Landmine Row",
+    "target": "Back",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "63",
+    "name": "Cable Rope Pullover",
+    "target": "Back",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "64",
+    "name": "Pendlay Row",
+    "target": "Back",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "65",
+    "name": "Cable Trap Shrug",
+    "target": "Back",
+    "sets": 5,
+    "reps": "12-16",
+    "rest": 90,
+    "tempo": "2-1-2-0",
+    "sessions": []
+  },
+  {
+    "id": "66",
+    "name": "Kroc Row",
+    "target": "Back",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "67",
+    "name": "Straight-Arm Pulldown",
+    "target": "Back",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "68",
+    "name": "Meadows Row",
+    "target": "Back",
+    "sets": 5,
+    "reps": "8-12",
+    "rest": 120,
+    "tempo": "3-0-2-0",
+    "sessions": []
+  },
+  {
+    "id": "69",
+    "name": "Barbell Behind-the-Back Shrug",
+    "target": "Back",
+    "sets": 5,
+    "reps": "12-16",
+    "rest": 90,
+    "tempo": "2-1-2-0",
+    "sessions": []
+  }
+]
